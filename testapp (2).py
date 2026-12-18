@@ -70,7 +70,7 @@ if st.button("ยืนยันการจองออกแบบ"):
 
     st.write("ชื่อลูกค้า:",name)
     st.write("สไตล์การตกแต่ง:",ticket)
-    st.write("จำนวน:",quantity,"ใบ")
+    st.write("จำนวน:",quantity,"ห้อง")
     st.write("ราคาต่อห้อง:",price,"บาท")
 
     st.success(f"ยอดชำระ{total:,}บาท")
